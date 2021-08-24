@@ -51,4 +51,4 @@
 | updated_at      | dateTime   | not null              |
 
 * `user_id` references `users` table
-* `jouranl_id` references `journals` table 
+* `journal_id` references `journals` table 
