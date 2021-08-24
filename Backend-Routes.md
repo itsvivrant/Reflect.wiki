@@ -1,11 +1,11 @@
-### Sessions
+# Sessions
 * Get login form and sign in
   * `GET/POST api/login`
 * Get signup form and sign up
   * `GET/POST api/signup`
 
 
-### Journals
+# Journals
 * Get journals
    * `GET /api/journals`
 * Create a journal
@@ -16,7 +16,7 @@
    * `DELETE /api/journals/:id`
  
 
-### Entries
+# Entries
 * Get journal entries
    * `GET /api/journals/:id/`
 * Get all entries 
